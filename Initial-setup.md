@@ -29,6 +29,19 @@ _Message queue max size kb should be set to at least_ **4096**
 ![message_queue](https://github.com/yumedev40/Yume_ProjectMedia/blob/master/memory%20settings.PNG?raw=true)
 
 ***
+**_Game Window Size Settings_**
+
+Yume is currently configured to work best with the following display settings:
+* Window size :  1920 width, 1080 height
+* Stretch mode : viewport
+* Aspect : keep
+
+![window_size](https://github.com/yumedev40/Yume_ProjectMedia/blob/master/project_size.PNG?raw=true)
+
+![stretch_and_aspect_settings](https://github.com/yumedev40/Yume_ProjectMedia/blob/master/display_settings_keep_size.PNG?raw=true)
+
+
+***
 
 The Yume editor should now be an available option in the Godot UI:
 
