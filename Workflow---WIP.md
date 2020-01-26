@@ -42,8 +42,6 @@ When Godot has a scene open in the editor, saving with **ctrl + s** will also sa
 
 Now if you hit the preview button, the preview image should begin playing the scene
 
-(You may need to open and close a newly created scene for the preview to work)
-
 ![](https://github.com/yumedev40/Yume_ProjectMedia/blob/master/preview_button.PNG?raw=true)
 
 ![](https://github.com/yumedev40/Yume_ProjectMedia/blob/master/preview_scene.PNG?raw=true)
